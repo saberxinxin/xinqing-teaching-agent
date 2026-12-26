@@ -1,0 +1,3 @@
+$ python -m src.main history --teacher li_teacher
+20261226_215113_144536 | normal | approved=True | revision=1 | memory_updated=True | scope=guarded | tools=['get_course_outline', 'get_activity_template', 'get_assessment_template', 'get_teaching_guidelines']
+20261226_215153_578432 | normal | approved=True | revision=0 | memory_updated=True | scope=guarded | tools=['get_course_outline', 'get_activity_template', 'get_assessment_template', 'get_teaching_guidelines']

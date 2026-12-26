@@ -1,0 +1,19 @@
+llm:
+  model: deepseek-v4-flash
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  temperature: 0.35
+  max_tokens: 4000
+  timeout_seconds: 120
+  max_retries: 1
+  thinking: disabled
+agent:
+  max_tool_rounds: 3
+  max_revisions: 1
+  max_memory_summaries: 6
+storage:
+  teacher_dir: data/teachers
+  session_dir: data/sessions
+optional_search:
+  enabled: false
+  tavily_api_key_env: TAVILY_API_KEY

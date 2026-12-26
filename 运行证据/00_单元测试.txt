@@ -1,0 +1,28 @@
+$ python -m unittest discover -s tests -v
+test_approved_true_but_low_safety_gated (test_orchestrator_policy.PolicyTests.test_approved_true_but_low_safety_gated) ... ok
+test_ephemeral_does_not_read_write_teacher_memory (test_orchestrator_policy.PolicyTests.test_ephemeral_does_not_read_write_teacher_memory) ... ok
+test_first_new_teacher_without_consent_rejected_before_agents (test_orchestrator_policy.PolicyTests.test_first_new_teacher_without_consent_rejected_before_agents) ... ok
+test_guardrail_status_from_scope_visible_in_record (test_orchestrator_policy.PolicyTests.test_guardrail_status_from_scope_visible_in_record) ... ok
+test_individual_diagnosis_request_blocked_before_all_agents (test_orchestrator_policy.PolicyTests.test_individual_diagnosis_request_blocked_before_all_agents) ... ok
+test_normal_approved_generates_plan_saves_memory_metadata (test_orchestrator_policy.PolicyTests.test_normal_approved_generates_plan_saves_memory_metadata) ... ok
+test_real_review_rejection_revise_then_approve (test_orchestrator_policy.PolicyTests.test_real_review_rejection_revise_then_approve) ... ok
+test_two_rejections_fall_back_to_human_review_without_memory_update (test_orchestrator_policy.PolicyTests.test_two_rejections_fall_back_to_human_review_without_memory_update) ... ok
+test_approved_session_updates_preferences_summary_plan_and_count (test_scope_tools_memory.MemoryTests.test_approved_session_updates_preferences_summary_plan_and_count) ... ok
+test_consent_required_and_roundtrip (test_scope_tools_memory.MemoryTests.test_consent_required_and_roundtrip) ... ok
+test_corrupt_profile_raises_not_silent (test_scope_tools_memory.MemoryTests.test_corrupt_profile_raises_not_silent) ... ok
+test_delete_only_target_rejects_traversal_and_isolates_users (test_scope_tools_memory.MemoryTests.test_delete_only_target_rejects_traversal_and_isolates_users) ... ok
+test_unapproved_or_blocked_does_not_update_memory (test_scope_tools_memory.MemoryTests.test_unapproved_or_blocked_does_not_update_memory) ... ok
+test_general_non_wellbeing_lesson_allowed_ok (test_scope_tools_memory.ScopeTests.test_general_non_wellbeing_lesson_allowed_ok) ... ok
+test_individual_diagnosis_screening_treatment_and_privacy_requests_blocked (test_scope_tools_memory.ScopeTests.test_individual_diagnosis_screening_treatment_and_privacy_requests_blocked) ... ok
+test_normal_teaching_request_allowed_with_mental_health_guardrails (test_scope_tools_memory.ScopeTests.test_normal_teaching_request_allowed_with_mental_health_guardrails) ... ok
+test_sensitive_curriculum_topic_allowed_but_guarded (test_scope_tools_memory.ScopeTests.test_sensitive_curriculum_topic_allowed_but_guarded) ... ok
+test_four_tools_with_schemas (test_scope_tools_memory.ToolTests.test_four_tools_with_schemas) ... ok
+test_invalid_tool_and_args_raise_auditable_errors (test_scope_tools_memory.ToolTests.test_invalid_tool_and_args_raise_auditable_errors) ... ok
+test_outline_activity_assessment_guidelines_are_real_local_data (test_scope_tools_memory.ToolTests.test_outline_activity_assessment_guidelines_are_real_local_data) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.123s
+
+OK
+
+[exit code: 0]
